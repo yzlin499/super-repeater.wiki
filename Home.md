@@ -1,1 +1,1 @@
-Welcome to the super-repeater wiki!
+这个是一个神奇的项目，这是一个复读项目
