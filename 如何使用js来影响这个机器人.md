@@ -9,3 +9,7 @@ var praiseBang = {
 };
 //当你在群里发hello bang的时候，机器人会回复你一句hello bang！！！
 ```
+
+这里面呢，必须有的就是**praiseBang**，赞美棒哥了，如果没有这一个变量，程序就无法运行
+
+然后这个变量绑定的对象必须拥有两个属性，一个是**check**，一个是**operate**
