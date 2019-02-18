@@ -4,3 +4,5 @@
     * [check的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94check)
     * [operate的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94operate)
     * [robot的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94robot)
+    * [groupID的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94groupID)
+    * [tools的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94tools)
