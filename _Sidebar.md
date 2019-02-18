@@ -7,3 +7,4 @@
     * [groupID的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94groupID)
     * [tools的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94tools)
     * [log的用法](https://github.com/yzlin499/super-repeater/wiki/js%E2%80%94%E2%80%94log)
+    * [调用java方法](https://github.com/yzlin499/super-repeater/wiki/js%E8%B0%83%E7%94%A8java)
