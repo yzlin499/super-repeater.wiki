@@ -10,10 +10,11 @@ String postData(String url, String param, Map<String, Object> head);
 ```
 //群里接收到消息hello bang的时候，发起get网络请求
 //发送消息到url，参数为k1=v1&k2=v2，header为accept: "*/*",connection: "Keep-Alive"
+//并且将获取的消息发送到群里
 var praiseBang = {
     check: "hello bang",
     operate: function(){
-        praiseBang.tools.getData("url","k1=v1&k2=v2",{
+        return praiseBang.tools.getData("url","k1=v1&k2=v2",{
             accept: "*/*",
             connection: "Keep-Alive"
         });
