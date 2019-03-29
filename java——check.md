@@ -75,3 +75,8 @@ public class HelloBang{
     }
 }
 ```
+
+## 关于Map参数的参考资料
+文档参考[httpapi文档](https://cqhttp.cc/docs/4.7/#/)
+
+字段参考[httpapi群事件字段](https://cqhttp.cc/docs/4.7/#/Post?id=%E4%B8%8A%E6%8A%A5%E6%95%B0%E6%8D%AE1)
