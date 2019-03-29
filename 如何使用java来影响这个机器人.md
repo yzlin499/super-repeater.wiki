@@ -17,6 +17,6 @@ public class HelloBang{
 //当你在群里发hello bang的时候，机器人会回复你一句hello bang！！！
 ```
 
-这里面呢，类名与文件名必须相同，毕竟这个是java的特性，方法为public
+这里面呢，类名不一定要为HelloBang，但是类名与文件名必须相同，毕竟这个是java的特性，类权限为public
 
 然后这个必须有两个public方法，一个是**check**，一个是**operate**
