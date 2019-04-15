@@ -15,4 +15,5 @@
     * [robot的用法](https://github.com/yzlin499/super-repeater/wiki/java%E2%80%94%E2%80%94robot)
     * [groupID的用法](https://github.com/yzlin499/super-repeater/wiki/java%E2%80%94%E2%80%94groupID)
     * [database的用法](https://github.com/yzlin499/super-repeater/wiki/java%E2%80%94%E2%80%94database)
+    * [log的用法](https://github.com/yzlin499/super-repeater/wiki/java%E2%80%94%E2%80%94log)
 
