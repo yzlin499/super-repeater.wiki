@@ -20,5 +20,5 @@ def operate():
 
 然后老样子，一个是**check**，一个是**operate**，必须拥有，这个是程序的基本运行条件
 
-# coding=utf-8这个作为第一行必须有
+\# coding=utf-8这个作为第一行必须有
 
