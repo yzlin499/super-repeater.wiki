@@ -19,3 +19,5 @@
 * [关于这么让这个python动起来](https://github.com/yzlin499/super-repeater/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8python%E6%9D%A5%E5%BD%B1%E5%93%8D%E8%BF%99%E4%B8%AA%E6%9C%BA%E5%99%A8%E4%BA%BA)
     * [check的用法](https://github.com/yzlin499/super-repeater/wiki/python%E2%80%94%E2%80%94check)
     * [operate的用法](https://github.com/yzlin499/super-repeater/wiki/python%E2%80%94%E2%80%94operate)
+    * [praiseBang的用法](https://github.com/yzlin499/super-repeater/wiki/python%E2%80%94%E2%80%94praiseBang)
+    * [调用java方法](https://github.com/yzlin499/super-repeater/wiki/python%E8%B0%83%E7%94%A8java)
